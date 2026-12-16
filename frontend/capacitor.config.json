@@ -1,0 +1,13 @@
+{
+  "appId": "com.linguashield.app",
+  "appName": "LinguaShield AI",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

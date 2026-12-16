@@ -1,0 +1,60 @@
+{
+  "name": "linguashield-crossplatform-app",
+  "private": true,
+  "version": "2.0.0",
+  "description": "LinguaShield AI Toxic Comment Moderation App for Web, iOS, Android, Windows, and macOS",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "desktop": "vite build && electron .",
+    "desktop:win": "vite build && electron-builder --win",
+    "desktop:mac": "vite build && electron-builder --mac",
+    "cap:sync": "vite build && cap sync",
+    "cap:android": "vite build && cap sync android && cap open android",
+    "cap:ios": "vite build && cap sync ios && cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^35.1.5",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.3.2"
+  },
+  "build": {
+    "appId": "com.linguashield.app",
+    "productName": "LinguaShield AI",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.utilities"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ]
+    }
+  }
+}
