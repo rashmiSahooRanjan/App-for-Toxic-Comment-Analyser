@@ -7,9 +7,9 @@ Full cross-platform toxic-comment detection application built with:
 
 ---
 ## 0. Deployment
--**Frotend**: https://frontend-l35b.onrender.com/
--**backend + ML model + MongoDB Atlas health directly at**: https://app-for-toxic-comment-analyser.onrender.com/api/health
--**Interactive API docs are also at**: https://app-for-toxic-comment-analyser.onrender.com/docs
+- **Frotend**: https://frontend-l35b.onrender.com/
+- **backend + ML model + MongoDB Atlas health directly at**: https://app-for-toxic-comment-analyser.onrender.com/api/health
+- **Interactive API docs are also at**: https://app-for-toxic-comment-analyser.onrender.com/docs
 ## 1. Folder Structure
 
 ```text
